@@ -1,36 +1,60 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:09090b,100:18181b&height=200&section=header&text=NGUYEN%20ANH%20KIET&fontSize=38&fontColor=ffffff&fontAlignY=40&desc=FULLSTACK%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEER&descSize=14&descAlignY=62&descColor=22c55e)
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:101b16,100:09090b&height=220&section=header&text=NGUYEN%20ANH%20KIET&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=FULLSTACK%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEER&descSize=15&descAlignY=57&descColor=22c55e" width="100%" />
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&width=650&height=45&lines=Fullstack+Developer+%7C+Software+Engineer;Building+Modern+Web+Applications;Engineering+Scalable+Backend+Systems;Developing+Real-world+Digital+Products;Ki%E1%BA%BFn+t%E1%BA%A1o+nh%E1%BB%AFng+s%E1%BA%A3n+ph%E1%BA%A9m+c%C3%B4ng+ngh%E1%BB%87" />
+  </a>
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&width=600&lines=Building+Modern+Web+Applications;Engineering+Scalable+Backend+Systems;Creating+Digital+Products;Build.+Optimize.+Innovate.)](https://git.io/typing-svg)
+<p align="center">
+  <b>Engineering ideas into real-world products.</b><br/>
+  <i>Biến ý tưởng thành những sản phẩm công nghệ thực tế.</i>
+</p>
 
-[![Website](https://img.shields.io/badge/WEBSITE-NODEXSTUDIO.INK-09090b?style=for-the-badge&logo=googlechrome&logoColor=22c55e)](https://nodexstudio.ink)
-[![GitHub](https://img.shields.io/badge/GITHUB-NODEXSTUDIOVN-09090b?style=for-the-badge&logo=github)](https://github.com/nodexstudiovn)
-
-</div>
-
----
-
-## 01 / ABOUT ME
-
-**Nguyen Anh Kiet** — Fullstack Developer & Software Engineer.
-
-I'm passionate about building modern web applications, engineering scalable backend systems and developing practical digital products.
-
-- Fullstack Web Development
-- Backend Architecture & API Engineering
-- Real-time Applications & WebSocket
-- Database Design & Optimization
-- Performance & Scalability
-- Software Development at NodeX Studio
-
-> Build with purpose. Engineer with precision. Improve continuously.
+<p align="center">
+  <a href="https://nodexstudio.ink">
+    <img src="https://img.shields.io/badge/WEBSITE-NODEXSTUDIO.INK-09090b?style=for-the-badge&logo=googlechrome&logoColor=22c55e" />
+  </a>
+  <a href="https://github.com/nodexstudiovn">
+    <img src="https://img.shields.io/badge/GITHUB-NODEXSTUDIOVN-09090b?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-## 02 / TECHNOLOGY STACK
+## 01. ABOUT ME — GIỚI THIỆU
 
-**BACKEND ENGINEERING**
+### Hello, I'm Nguyen Anh Kiet 👋
+
+I'm a Fullstack Developer passionate about building modern web applications, designing scalable backend architectures and developing software that solves real-world problems.
+
+I'm particularly interested in system performance, database optimization, real-time applications and engineering reliable software solutions.
+
+**Xin chào, mình là Nguyễn Anh Kiệt!**
+
+Mình là một Fullstack Developer yêu thích công nghệ và phát triển phần mềm. Mình tập trung xây dựng các ứng dụng web hiện đại, kiến trúc backend có khả năng mở rộng và những giải pháp phần mềm giải quyết các bài toán thực tế.
+
+Mình đặc biệt quan tâm đến hiệu năng hệ thống, tối ưu cơ sở dữ liệu, ứng dụng thời gian thực và khả năng xử lý tải lớn.
+
+**CURRENT FOCUS / ĐỊNH HƯỚNG**
+
+- Fullstack Web Development — Phát triển ứng dụng Web Fullstack.
+- Backend Architecture — Kiến trúc hệ thống Backend.
+- System Optimization — Tối ưu hiệu năng hệ thống.
+- Real-time Applications — Ứng dụng thời gian thực.
+- Software Engineering — Kỹ thuật phát triển phần mềm.
+
+> **Build with purpose. Engineer with precision.**
+>
+> *Xây dựng bằng mục tiêu. Phát triển bằng tư duy kỹ thuật.*
+
+---
+
+## 02. TECHNOLOGY STACK — CÔNG NGHỆ
+
+### Backend Development / Phát triển Backend
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
@@ -46,7 +70,7 @@ I'm passionate about building modern web applications, engineering scalable back
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 
-**FRONTEND ENGINEERING**
+### Frontend Development / Phát triển Frontend
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -58,7 +82,7 @@ I'm passionate about building modern web applications, engineering scalable back
 ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=white)
 ![Nuxt.js](https://img.shields.io/badge/Nuxt.js-00DC82?style=flat-square&logo=nuxt&logoColor=white)
 
-**DATABASE & INFRASTRUCTURE**
+### Database & Infrastructure / Cơ sở dữ liệu & Hạ tầng
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
@@ -71,20 +95,24 @@ I'm passionate about building modern web applications, engineering scalable back
 
 ---
 
-## 03 / ENGINEERING INTERESTS
+## 03. ENGINEERING INTERESTS — LĨNH VỰC QUAN TÂM
 
-| AREA | ENGINEERING FOCUS |
+| Engineering Domain | Lĩnh vực kỹ thuật |
 |:---|:---|
-| Architecture | Scalable & Maintainable Systems |
-| Backend | API Design & Business Logic |
-| Real-time | WebSocket & Event-driven Systems |
-| Performance | Caching & Query Optimization |
-| Database | Transactions & Data Integrity |
-| Infrastructure | Linux & Deployment |
+| System Architecture | Kiến trúc hệ thống có khả năng mở rộng |
+| Backend Engineering | Thiết kế API và xử lý nghiệp vụ |
+| Real-time Systems | Hệ thống thời gian thực, WebSocket |
+| Performance Optimization | Tối ưu hiệu năng và truy vấn |
+| Database Engineering | Giao dịch và tính toàn vẹn dữ liệu |
+| Infrastructure | Linux, triển khai và vận hành |
 
 ---
 
-## 04 / FEATURED PROJECTS
+## 04. FEATURED PROJECTS — DỰ ÁN NỔI BẬT
+
+**A selection of projects developed under NodeX Studio.**
+
+*Một số dự án được phát triển trong hệ sinh thái NodeX Studio.*
 
 [![Framework](https://github-readme-stats.vercel.app/api/pin/?username=nodexstudiovn&repo=framework&theme=transparent&hide_border=true&title_color=22c55e&icon_color=22c55e)](https://github.com/nodexstudiovn/framework)
 
@@ -94,7 +122,7 @@ I'm passionate about building modern web applications, engineering scalable back
 
 ---
 
-## 05 / GITHUB STATISTICS
+## 05. GITHUB STATISTICS — THỐNG KÊ GITHUB
 
 <div align="center">
 
@@ -108,13 +136,23 @@ I'm passionate about building modern web applications, engineering scalable back
 
 ---
 
-## 06 / CONNECT WITH ME
+## 06. CONNECT — KẾT NỐI
 
-Interested in technology, software engineering and building meaningful products.
+**Open to technology, collaboration and new ideas.**
 
-**Let's build something great.**
+*Mình luôn sẵn sàng kết nối, trao đổi công nghệ và cùng phát triển những ý tưởng mới.*
 
-- Website: https://nodexstudio.ink
-- GitHub: https://github.com/nodexstudiovn
+- **Website:** https://nodexstudio.ink
+- **GitHub:** https://github.com/nodexstudiovn
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:18181b,100:09090b&height=120&section=footer&text=BUILD.%20OPTIMIZE.%20INNOVATE.&fontSize=18&fontColor=22c55e&fontAlignY=65)
+<div align="center">
+
+### NODEX STUDIO
+
+**BUILD. OPTIMIZE. INNOVATE.**
+
+*Kiến tạo. Tối ưu. Đổi mới.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:101b16,100:09090b&height=120&section=footer" width="100%" />
+
+</div>
